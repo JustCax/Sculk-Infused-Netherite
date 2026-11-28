@@ -1,161 +1,125 @@
 <p align="center">
-  <img src="logo.png" alt="Sculk-Infused Netherite logo" width="256">
+  <img src="logo.png" alt="Sculk-Infused Netherite logo" width="180">
 </p>
 
-# Sculk-Infused Netherite
+<h1 align="center">Sculk-Infused Netherite</h1>
+<p align="center"><strong>Enter the Deep Dark. Master its power. Perfect your equipment.</strong></p>
+<p align="center">A late-game progression addon for Advanced Netherite, inspired by sculk and the Warden.</p>
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/sculk-infused-netherite">CurseForge Downloads</a> |
+  <a href="https://sculkinfusednetherite.pages.dev/wiki/">Official Wiki</a> |
+  <a href="https://github.com/JustCax/Sculk-Infused-Netherite/releases">GitHub Releases</a> |
+  <a href="https://github.com/JustCax/Sculk-Infused-Netherite/issues">Bug Reports</a>
+</p>
 
-Expand your progression into the Deep Dark with Sculk-Infused Netherite equipment, custom enchantments, powerful Warden-themed utilities, and the Sculk Workbench.
+<p align="center">
+  <img src="docs/images/hero.webp" alt="A player facing the Warden in the Deep Dark" width="950">
+</p>
 
-## Official Downloads
+> **Release information:** Minecraft 1.21.1 and 26.2 on Fabric and NeoForge are the four target builds for v1.2.0. Choose files from the official CurseForge page by **both Minecraft version and loader**. GitHub Release mirrors and source tags should be published only after the corresponding source commit and JARs have been verified. The [wiki](https://sculkinfusednetherite.pages.dev/wiki/) is being updated for v1.2.0.
 
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sculk-infused-netherite) — current release
-- [GitHub Releases](https://github.com/JustCax/Sculk-Infused-Netherite/releases) — mirrors, when published
-- Modrinth — under review
-- [Official wiki](https://sculkinfusednetherite.pages.dev/wiki/) — all 135 abilities, recipes, enchantment mechanics
+## Why Sculk-Infused Netherite?
 
-> **Unofficial addon project.**
-> Sculk-Infused Netherite is not affiliated with or endorsed by Mojang Studios, Microsoft, or the creators of the mods it integrates with.
+Turn Advanced Netherite Diamond equipment into Sculk-Infused gear at the **Sculk Workbench**, then strengthen it across **15 Infusion Levels**. Instead of replacing your equipment after a single upgrade, you continue unlocking abilities as you explore, fight, mine, farm, and progress through the Deep Dark.
 
-## About
+- **Nine equipment paths:** sword, pickaxe, axe, shovel, hoe, helmet, chestplate, leggings, and boots.
+- **135 cumulative Infusion abilities:** one new ability at each of 15 levels per piece.
+- **Three Stabilization milestones:** at Levels 5, 10, and 15.
+- **Deep Link, Sculk Relay, and Deep Synchrony:** progression for a coordinated armor set.
+- **Nine custom enchantments**, plus Warden-themed utilities and Deep Dark loot integration.
+- **Sculk Guide and Ability GUI** to learn recipes and manage unlocked abilities.
 
-Sculk-Infused Netherite is a late-game progression addon for Minecraft 1.21.1 on NeoForge.
+The Infusion System and its 135 abilities were introduced in **v1.1.0**. Version **1.2.0 (QA HAUL Update)** expands Minecraft/loader support and improves recipes, interfaces, visuals, and compatibility.
 
-Upgrade Advanced Netherite Diamond equipment using Deep Dark resources in the custom **Sculk Workbench**, then develop that equipment through a **15-level Infusion System** until it is fully stabilized and perfected.
+## Screenshots
 
-The design goal is equipment that keeps progressing across a long playthrough, rather than acting as a one-time gear swap.
+| Equipment and materials | Sculk Workbench and Stabilization |
+| :---: | :---: |
+| ![Sculk-Infused gear showcase](docs/images/equipment.webp) | ![Harmonic Stabilization in the Sculk Workbench](docs/images/stabilization.webp) |
+| **Nine progression paths** | **Level 5 / 10 / 15 milestones** |
+| ![In-game Sculk Guide](docs/images/guide.webp) | ![Ability management screen](docs/images/ability.webp) |
+| **Interactive Sculk Guide** | **Configurable equipment abilities** |
 
-## The Infusion Update — version 1.1.0
+## The Infusion System
 
-Every Sculk-Infused weapon, tool and armor piece now has its own progression path from **Infusion Level 1 to 15**. Across the nine supported pieces this is **135 unique abilities**, and they are cumulative: a Level 15 item keeps everything a Level 1 item had and adds 14 more unlocks.
+Each Sculk-Infused item gains a new ability as it advances through 15 levels. Earlier unlocks remain available, and progression is stored on the item. The **Infusion Vessel** can hold **3,000 Stored Infusion**, earned through Deep Dark gameplay.
 
-Progression is divided by three **Stabilization** milestones, performed at the Sculk Workbench:
+| Milestone | Infusion Level | Required Stored Infusion |
+| --- | ---: | ---: |
+| First Stabilization | 5 | 250 |
+| Deep Stabilization | 10 | 600 |
+| Harmonic Stabilization | 15 | 1,200 |
 
-| Level | Stabilization | Cost |
+Perform Stabilization at the Sculk Workbench before proceeding beyond a milestone. The upgrade preserves the equipment type and its existing item data, including custom names, enchantments, and durability.
+
+### Specializations
+
+| Equipment | Focus |
+| --- | --- |
+| Sword | Combat, echoes, target awareness, and movement |
+| Pickaxe | Mining, ore sensing, and underground exploration |
+| Axe | Trees, connected timber, and chopping mechanics |
+| Shovel | Excavation and terrain awareness |
+| Hoe | Harvesting, soil, and cultivation |
+| Helmet | Awareness, vibrations, and threat detection |
+| Chestplate | Defense, barriers, and stored force |
+| Leggings | Stability, inertia, and endurance |
+| Boots | Movement, landing, and traversal |
+
+### Armor-set progression
+
+- **Level 5 - Deep Link:** interactions between four stabilized armor pieces.
+- **Level 10 - Sculk Relay:** a Synchrony Meter powered by meaningful armor events.
+- **Level 15 - Deep Synchrony:** an advanced, manually activated full-set ability.
+
+## Warden-themed items and world integration
+
+The mod includes the **Warden Ring**, **Sculk-Infused Golden Apple**, **Sonic Aegis**, **Quieting Sigil**, **Vibration Decoy**, **Sonic Aegis Shard**, **Echo Seal**, and the **Infusion Vessel**.
+
+**Sonic Aegis:** hold it in the offhand to absorb **one Warden sonic boom**. The item then becomes a **Cracked Sonic Aegis**, which can be repaired with an **Echo Shard** in the Sculk Workbench. The cracked item is obtained from the Warden interaction, not through an independent crafting recipe.
+
+Sculk-Infused Netherite also integrates with Ancient City exploration, sculk events, and relevant Deep Dark loot. On Minecraft **26.2**, mod-owned Deep Dark crafting materials replace ingredients that would otherwise require Deeper and Darker.
+
+## What's new in v1.2.0 - QA HAUL Update?
+
+- Expanded support to **four Minecraft/loader combinations**: 1.21.1 Fabric and NeoForge, and 26.2 Fabric and NeoForge.
+- Expanded the **in-game Sculk Guide**, item descriptions, and Ability GUI.
+- Improved **Sculk Workbench and Stabilization recipe displays** in JEI; REI integration on Minecraft 1.21.1.
+- Improved inventory interactions, Infusion Vessel previews, and utility-item behavior.
+- Updated advancement visuals, armor appearance, recipes, and compatibility across ports.
+- Added **Minecraft 26.2-specific crafting materials** and accessory integrations.
+
+See the [complete v1.2.0 release notes](docs/RELEASE_NOTES_1.2.0.md) and [version history](CHANGELOG.md).
+
+## Downloads and requirements
+
+**Download the file that matches both your Minecraft version and mod loader.** Advanced Netherite has separate Fabric and NeoForge distributions; do not install the wrong loader variant.
+
+| Minecraft | Loader | Required companion mods |
 | --- | --- | --- |
-| 5 | First Stabilization | 250 Stored Infusion |
-| 10 | Deep Stabilization | 600 Stored Infusion |
-| 15 | Harmonic Stabilization | 1200 Stored Infusion |
+| **1.21.1** | **Fabric** | Fabric API, Advanced Netherite (Fabric), Accessories, Deeper and Darker |
+| **1.21.1** | **NeoForge** | Advanced Netherite (NeoForge), Accessories, Deeper and Darker |
+| **26.2** | **Fabric** | Fabric API, Advanced Netherite (Fabric), Trinkets Updated |
+| **26.2** | **NeoForge** | Advanced Netherite (NeoForge), Curios |
 
-A piece cannot level past a milestone until that Stabilization is done, so leveling and stabilizing alternate throughout a run.
+- **Java:** Java 21 for Minecraft 1.21.1; Java 25 for Minecraft 26.2, per the release preparation matrix.
+- **JEI:** optional recipe viewing on all four v1.2.0 builds.
+- **REI:** optional recipe viewing on Minecraft 1.21.1 Fabric and NeoForge.
+- **Enchanting Infuser:** supported in the original 1.21.1 NeoForge integration; confirm exact versions before adding it to other configurations.
+- **Client and server:** use matching versions of the mod and required dependencies on both sides. Recipe viewers are optional client integrations.
 
-**Stored Infusion** is carried in the reusable **Infusion Vessel**, which holds up to 3000. It is earned by doing Deep Dark things rather than by crafting: killing Deep Dark mobs, killing Deeper and Darker creatures, defeating Wardens, activating natural Sculk Shriekers, summoning a Warden, or absorbing a real Warden Sonic Boom with a Sonic Aegis.
+For setup details and modpack guidance, see [Installation and Compatibility](docs/INSTALLATION.md).
 
-## Features
+## Modpack policy
 
-### Progression
+**Unmodified official releases may be included in modpacks** when obtained through an official distribution source, subject to the [LICENSE](LICENSE). Standalone reuploads, modified distributions, derivative releases, and reuse of original artwork require explicit permission.
 
-- 9 equipment progression paths — 5 tools and weapons, 4 armor pieces
-- 15 Infusion Levels per piece, **135 cumulative abilities** in total
-- Three Stabilizations at Levels 5, 10 and 15
-- Reusable Infusion Vessel with 3000 Stored Infusion
-- Progression is stored on the item itself — enchantments, durability and custom names survive every level
-- Existing Sculk-Infused gear can be brought into the Infusion System, so older worlds stay valid
+## Credits and disclaimer
 
-### Equipment
+**Created by:** JustCax and BlackCatGirl_08  
+**Texture artist:** BlackCatGirl_08  
+**Development history:** originally created with MCreator; subsequently developed and maintained independently.
 
-- Sculk-Infused Diamond Netherite sword, pickaxe, axe, shovel and hoe
-- Sculk-Infused Diamond Netherite helmet, chestplate, leggings and boots
-- Sculk Workbench crafting and Stabilization station
+See [CREDITS.md](CREDITS.md). Sculk-Infused Netherite is an **unofficial addon** and is not affiliated with or endorsed by Mojang Studios, Microsoft, or the developers of its companion mods.
 
-### Armor set system
-
-A fully developed set gains a layer the individual pieces do not have. Every tier requires all four pieces at the listed level with the matching Stabilization.
-
-- **Level 5 — Deep Link** — cross-piece interactions
-- **Level 10 — Sculk Relay** — unlocks the Synchrony Meter, which builds from real armor events
-- **Level 15 — Deep Synchrony** — at maximum Synchrony, manually activated, enhances all four armor subsystems
-
-### Enchantments
-
-Nine Deep Dark-themed enchantments. Resonant Fracture, Warden's Wrath, Deep Listener, Resonant Excavation, Deep Current, Seismic Thread, Pressure Sense, Earthquake and Echo Streak. Several of them scale directly with Infusion Level, so enchanting and leveling are complementary.
-
-### Warden-themed utilities
-
-- **Warden Ring** — ring slot accessory, +1 max health and Resistance I while worn
-- **Sculk-Infused Golden Apple**
-- **Sonic Aegis** and **Cracked Sonic Aegis**
-- **Sonic Aegis Shard**
-- **Echo Seal**
-- **Quieting Sigil**
-- **Vibration Decoy**
-- **Infusion Vessel**
-
-### World integration
-
-- Ancient City loot integration
-- Deeper and Darker Ancient Temple loot integration
-- Deep Dark exploration is the intended main source of progression material
-
-### Quality of life
-
-- Custom advancement progression tree, including a **Perfected** advancement per piece
-- JEI integration for Sculk Workbench recipes
-- Enchanting Infuser compatibility
-- Custom tooltips, particles and sound effects
-- Multiplayer-compatible progression
-
-## Requirements
-
-### Required
-
-| Mod | Version |
-| --- | --- |
-| Minecraft | 1.21.1 |
-| NeoForge | 21.1.235+ |
-| Advanced Netherite | 2.3.1+ |
-| Deeper and Darker | 1.4.1+ |
-| Accessories (NeoForge build) | 1.1.0-beta.53+1.21.1 |
-
-### Optional integrations
-
-| Mod | Version |
-| --- | --- |
-| Just Enough Items (JEI) | 19.21.0.247+ |
-| Enchanting Infuser | 21.1.4+ |
-
-The **NeoForge** build of Accessories is required on 1.21.1. It provides the ring slot used by the Warden Ring.
-
-## Tested environment
-
-The 1.1.0 release was tested with:
-
-- Minecraft 1.21.1
-- NeoForge 21.1.235
-- Advanced Netherite 2.3.1
-- Deeper and Darker 1.4.1
-- Accessories 1.1.0-beta.53+1.21.1
-- JEI 19.21.0.247
-- Enchanting Infuser 21.1.4
-
-Later dependency versions may also work.
-
-## Credits
-
-Created by **JustCax** and **BlackCatGirl_08**.
-
-**Texture Artist:** BlackCatGirl_08
-
-All textures are original assets created specifically for this project.
-
-See [CREDITS.md](CREDITS.md) for additional project and dependency credits.
-
-## Contact
-
-For questions or other inquiries:
-
-- **JustCax** — Discord: `caxtmt`
-- **BlackCatGirl_08** — Discord: `blackcatgirl_08`
-
-For bug reports, please prefer the [GitHub Issue Tracker](https://github.com/JustCax/Sculk-Infused-Netherite/issues).
-
-## Modpack Policy
-
-Unmodified official releases of Sculk-Infused Netherite may be included in modpacks, provided that the mod is obtained from an official distribution source.
-
-Reuploads, modified distributions, derivative releases, and reuse of project assets require explicit permission.
-
-## License
-
-**All Rights Reserved.**
-
-See [LICENSE](LICENSE) for the project terms. Third-party projects and dependencies remain governed by their own licenses.
+**License:** [All Rights Reserved](LICENSE). For bug reports, visit the [issue tracker](https://github.com/JustCax/Sculk-Infused-Netherite/issues).

@@ -1,73 +1,87 @@
 # Changelog
 
-All notable changes to Sculk-Infused Netherite are recorded here.
+Notable changes to Sculk-Infused Netherite are recorded below. Each release's content and compatibility belong to that release; features introduced in older versions are not reclassified as new in v1.2.0.
 
-## 1.1.0 — The Infusion Update
+## 1.2.0 - QA HAUL Update
 
-The headline release. Sculk-Infused equipment stops being a one-time upgrade and
-becomes a progression system.
+A platform-expansion and quality update. The **15-level Infusion System and 135 abilities arrived in 1.1.0**, not in this release.
 
-### Added
+### Platform and dependency support
 
-- **15 Infusion Levels** for every Sculk-Infused weapon, tool and armor piece.
-- **135 cumulative Infusion abilities** across the nine supported pieces, 15 each.
-  Abilities stack: a Level 15 item keeps everything a Level 1 item had.
-- **Stabilization** at Infusion Level 5, 10 and 15 — First, Deep and Harmonic
-  Stabilization, performed at the Sculk Workbench. A piece cannot level past a
-  milestone until that Stabilization is completed.
-- **Infusion Vessel**, a reusable item that banks Stored Infusion and holds up to
-  3000. Stored Infusion is earned through Deep Dark activity, not crafted.
-- **Deep Link, Sculk Relay and Deep Synchrony**, a set progression layer for armor.
-  Deep Link at four pieces on Level 5, Sculk Relay plus the Synchrony Meter at
-  Level 10, Deep Synchrony at Level 15.
-- **Four new enchantments:** Deep Current, Seismic Thread, Pressure Sense and
-  Echo Streak, bringing the total to nine.
-- **Advancements** for completing the new progression, including a **Perfected**
-  advancement per equipment piece.
-- **Sculk Workbench** expansion and further Deep Dark integration.
-- Migration support so **existing Sculk-Infused equipment** can enter the Infusion
-  System.
+- Added **Minecraft 1.21.1 Fabric** support alongside the existing NeoForge port.
+- Added **Minecraft 26.2 Fabric and NeoForge** builds.
+- Adapted Warden Ring accessories: **Accessories** on 1.21.1, **Trinkets Updated** on 26.2 Fabric, and **Curios** on 26.2 NeoForge.
+- Added mod-owned Deep Dark crafting materials on 26.2 to replace unavailable Deeper and Darker ingredients.
 
-### Notes
+### Guide, interfaces, and progression clarity
 
-- Progression is stored on the item itself, so enchantments, durability and custom
-  names are preserved across every level and every Stabilization.
-- Progression systems are multiplayer-compatible and work in a client and server
-  environment.
+- Expanded the in-game **Sculk Guide** with clearer recipes, item explanations, abilities, and enchantment information.
+- Improved the **Ability GUI**, including ordinary player-inventory access and ability descriptions.
+- Corrected **Sculk Workbench recipe views** in supported JEI/REI integrations.
+- Fixed **Stabilization previews** to show consistent equipment before and after upgrading.
+- Corrected recipe previews of **Infusion Vessel charges** for Stabilization costs.
+- Updated guide terminology and Sonic Aegis acquisition/repair instructions.
 
-## 1.0.2 — Pre-Infusion public release
+### Gameplay and presentation fixes
 
-Public release containing the core Sculk-Infused equipment, utilities, Sculk
-Workbench, enchantments and advancement ecosystem.
+- Improved Sonic Aegis interactions and the representation of **Cracked Sonic Aegis** (obtained after absorbing one Warden sonic boom; repaired with an Echo Shard at the Sculk Workbench).
+- Corrected **Quieting Sigil** right-click behavior where it interfered with ordinary interactions.
+- Improved Infusion Vessel charging where affected.
+- Corrected smithing template duplication recipes in the 26.2 builds.
+- Restored or corrected sculk advancement backgrounds and other UI visuals.
+- Improved armor appearance, equipment display, and supported client/runtime compatibility.
 
-## 1.0.1 — Metadata and Localization Fixes
+### Recipe-viewer coverage
 
-### Changed
+- **JEI:** integration for all four 1.2.0 builds.
+- **REI:** integration for 1.21.1 Fabric and NeoForge.
+- Automated tests, client testing, and server runtime checks were completed during development, as reported by the project owner. This changelog does not claim specific test counts or provide independent build logs.
 
-- Corrected project metadata
-- Improved English localization consistency
-- Updated credits and project information
+See [v1.2.0 release notes](docs/RELEASE_NOTES_1.2.0.md) for the supported-build matrix and installation guidance.
 
-### Notes
+---
 
-- No gameplay or balance changes
+## 1.1.0 - The Infusion Update
 
-## 1.0.0 — Initial Release
+The headline progression release. Sculk-Infused equipment stopped being a one-time upgrade and became a growing equipment system.
 
 ### Added
 
-- Sculk-Infused Netherite armor set
-- Sculk-Infused Netherite tools and weapons
-- Custom Sculk Workbench crafting system
-- Custom Deep Dark-themed enchantments
-- Warden Ring accessory
-- Sculk-Infused Golden Apple
-- Sonic Aegis and Cracked Sonic Aegis
-- Quieting Sigil
-- Vibration Decoy
-- Custom advancement progression
-- JEI integration for Sculk Workbench recipes
-- Enchanting Infuser compatibility
-- Ancient City loot integration
-- Deeper and Darker Ancient Temple loot integration
-- Custom tooltips, particles and sound effects
+- **15 Infusion Levels** for every Sculk-Infused weapon, tool, and armor piece.
+- **135 cumulative Infusion abilities** across the nine supported pieces. Every new level adds an ability without removing earlier unlocks.
+- **Stabilization** at Infusion Levels 5, 10, and 15 - First, Deep, and Harmonic Stabilization - performed at the Sculk Workbench.
+- **Infusion Vessel**, a reusable item storing up to **3,000 Stored Infusion**, earned through Deep Dark gameplay.
+- **Deep Link, Sculk Relay, and Deep Synchrony**, full-set progression at Levels 5, 10, and 15.
+- **Four additional enchantments:** Deep Current, Seismic Thread, Pressure Sense, and Echo Streak, bringing the total to nine.
+- Advancement goals for perfecting each equipment path.
+- Extended Sculk Workbench progression, Deep Dark integration, and migration support for existing Sculk-Infused gear.
+
+### Notes
+
+- Progression preserves item identity, custom names, enchantments, and durability.
+- Developed for multiplayer-compatible, client/server gameplay.
+
+## 1.0.2 - Equipment Tooltip and Warden Ring Enchantment Fixes
+
+- Fixed the armor tooltip incorrectly mentioning **Pillagers** instead of **Piglins**.
+- Corrected Warden Ring enchantment restrictions. The ring **can no longer be enchanted** through Enchanting Infuser, anvils, enchanted books, or other enchantment systems.
+- No balance changes.
+
+## 1.0.1 - Metadata and Localization Fixes
+
+- Corrected project metadata.
+- Improved English localization consistency.
+- Updated creator credits and project information.
+- No gameplay or balance changes from 1.0.0.
+
+## 1.0.0 - Initial Release
+
+- Added Sculk-Infused Netherite armor, tools, and weapons.
+- Added the Sculk Workbench and its custom crafting system.
+- Added five custom Deep Dark-themed enchantments.
+- Added Warden Ring and Sculk-Infused Golden Apple.
+- Added Sonic Aegis, Cracked Sonic Aegis, Quieting Sigil, and Vibration Decoy.
+- Added a dedicated advancement progression tree.
+- Added Ancient City and Deeper and Darker Ancient Temple loot integration.
+- Added JEI and Enchanting Infuser integration.
+- Added custom particles, sounds, textures, and tooltips.
