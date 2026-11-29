@@ -16,7 +16,7 @@
   <img src="docs/images/hero.webp" alt="A player facing the Warden in the Deep Dark" width="950">
 </p>
 
-> **Release information:** Minecraft 1.21.1 and 26.2 on Fabric and NeoForge are the four target builds for v1.2.0. Choose files from the official CurseForge page by **both Minecraft version and loader**. GitHub Release mirrors and source tags should be published only after the corresponding source commit and JARs have been verified. The [wiki](https://sculkinfusednetherite.pages.dev/wiki/) is being updated for v1.2.0.
+> **Pick your build:** **1.2.1** is the update for Minecraft **26.2 Fabric and NeoForge**. Use **1.2.0** on Minecraft **1.21.1**. Match both the Minecraft version and loader on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/sculk-infused-netherite/files/all).
 
 ## Why Sculk-Infused Netherite?
 
@@ -80,6 +80,10 @@ The mod includes the **Warden Ring**, **Sculk-Infused Golden Apple**, **Sonic Ae
 
 Sculk-Infused Netherite also integrates with Ancient City exploration, sculk events, and relevant Deep Dark loot. On Minecraft **26.2**, mod-owned Deep Dark crafting materials replace ingredients that would otherwise require Deeper and Darker.
 
+## What's new in 1.2.1 for Minecraft 26.2?
+
+Both loaders now use the same progression. Get **Vibration Cores** from Wardens or Ancient City chests and combine them with **Phantom Membranes** and an **Echo Shard**. Find your first **Sculk-Infusion Smithing Template** in an Ancient City chest, then duplicate it with **seven Sculk** and **one Echo Shard**. The in-game **Sculk Guide** shows the updated recipes. See the [1.2.1 changelog](CHANGELOG.md#121--minecraft-262-fabric-and-neoforge).
+
 ## What's new in v1.2.0 - QA HAUL Update?
 
 - Expanded support to **four Minecraft/loader combinations**: 1.21.1 Fabric and NeoForge, and 26.2 Fabric and NeoForge.
@@ -102,8 +106,8 @@ See the [complete v1.2.0 release notes](docs/RELEASE_NOTES_1.2.0.md) and [versio
 | **26.2** | **Fabric** | Fabric API, Advanced Netherite (Fabric), Trinkets Updated |
 | **26.2** | **NeoForge** | Advanced Netherite (NeoForge), Curios |
 
-- **Java:** Java 21 for Minecraft 1.21.1; Java 25 for Minecraft 26.2, per the release preparation matrix.
-- **JEI:** optional recipe viewing on all four v1.2.0 builds.
+- **Java:** Java 21 for Minecraft 1.21.1; Java 25 for Minecraft 26.2.
+- **JEI:** optional recipe viewing on all supported builds.
 - **REI:** optional recipe viewing on Minecraft 1.21.1 Fabric and NeoForge.
 - **Enchanting Infuser:** supported in the original 1.21.1 NeoForge integration; confirm exact versions before adding it to other configurations.
 - **Client and server:** use matching versions of the mod and required dependencies on both sides. Recipe viewers are optional client integrations.

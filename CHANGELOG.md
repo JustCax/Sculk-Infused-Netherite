@@ -1,6 +1,18 @@
 # Changelog
 
-Notable changes to Sculk-Infused Netherite are recorded below. Each release's content and compatibility belong to that release; features introduced in older versions are not reclassified as new in v1.2.0.
+Notable changes to Sculk-Infused Netherite are recorded below.
+
+## 1.2.1 — Minecraft 26.2 Fabric and NeoForge
+
+- Wardens now drop 1–3 Vibration Cores, and Ancient City chests can also contain one. Existing cores keep their name and texture.
+- Craft an Attuned Echo Shard with four Phantom Membranes, four Vibration Cores, and one Echo Shard.
+- Find the first Sculk-Infusion Smithing Template in an Ancient City chest. Duplicate it with one existing template, seven Sculk, and one Echo Shard.
+- Updated the in-game Sculk Guide to show the loot sources and recipes.
+- Fabric and NeoForge now follow the same progression.
+
+This update applies to Minecraft 26.2. The Minecraft 1.21.1 builds remain on 1.2.0.
+
+---
 
 ## 1.2.0 - QA HAUL Update
 
